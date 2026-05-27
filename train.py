@@ -10,7 +10,7 @@ from sklearn.pipeline import Pipeline
 # ============================
 # LOAD DATA
 # ============================
-df = pd.read_csv("../dataset/StressLevelDataset.csv")
+df = pd.read_csv("dataset/StressLevelDataset.csv")
 
 print("Dataset shape:", df.shape)
 
@@ -66,7 +66,7 @@ print(confusion_matrix(y_test,pred))
 # ============================
 # SAVE MODEL
 # ============================
-joblib.dump(pipeline,"../model/stress_modeltain.pkl")
-joblib.dump(X.columns.tolist(),"../model/featurestrain.pkl")
+joblib.dump(pipeline,"model/stress_modeltrain.pkl")
+joblib.dump(X.columns.tolist(),"model/featurestrain.pkl")
 
 print("\n✅ Model saved successfully")

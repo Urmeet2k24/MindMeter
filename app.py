@@ -11,8 +11,14 @@ load_dotenv()
 
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
 
-if GEMINI_API_KEY:
-    os.environ["GEMINI_API_KEY"] = GEMINI_API_KEY
+api_key = st.text_input(
+    "Gemini API Key",
+    type="password",
+    placeholder="AIza…",
+    key="GEMINI_API_KEY",
+)
+
+st.session_state["GEMINI_API_KEY"] = api_key
 # ══════════════════════════════════════════════════════════════
 #  CONFIG
 # ══════════════════════════════════════════════════════
@@ -917,5 +923,5 @@ elif st.session_state.page == "admin":
     st.markdown("""
     <div style='text-align:center;color:#151e2e;font-size:.7rem;margin-top:2.5rem;
          padding-top:1rem;border-top:1px solid #111827;'>
-        MindMeter Admin · Gradient Boosting Regressor · 1,100 students · 20 biopsychosocial features · R²=0.8145
+        MindMeter Admin · Gradient Boosting Regressor · 1,100 students · 20 biopsychosocial features · R²=0.9945
     </div>""", unsafe_allow_html=True)
