@@ -11,14 +11,13 @@ load_dotenv()
 
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
 
-api_key = st.text_input(
-    "Gemini API Key",
-    type="password",
-    placeholder="AIza…",
-    key="GEMINI_API_KEY",
-)
+#api_key = st.text_input(
+#    "Gemini API Key",
+#    type="password",
+#    placeholder="AIza…",
+#    key="GEMINI_API_KEY",)
 
-st.session_state["GEMINI_API_KEY"] = api_key
+
 # ══════════════════════════════════════════════════════════════
 #  CONFIG
 # ══════════════════════════════════════════════════════
